@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explainable Toxic Comment Classification & Demographic Bias Auditing</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca',
+              900: '#312e81',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- Custom Style -->
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col font-sans antialiased selection:bg-indigo-500 selection:text-white">
+
+  <!-- Top Navbar -->
+  <header class="border-b border-slate-800 bg-slate-900/80 backdrop-blur sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <div class="flex items-center space-x-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-600 to-violet-500 flex items-center justify-center shadow-lg shadow-indigo-500/20">
+          <i class="fa-solid fa-shield-halved text-white text-lg"></i>
+        </div>
+        <div>
+          <h1 class="text-lg font-bold tracking-tight bg-gradient-to-r from-white via-slate-200 to-indigo-300 bg-clip-text text-transparent">
+            Explainable Toxicity & Bias Auditor
+          </h1>
+          <p class="text-xs text-slate-400">Demographic Subgroup Fairness & XAI</p>
+        </div>
+      </div>
+      
+      <div class="flex items-center space-x-3">
+        <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-emerald-950 text-emerald-400 border border-emerald-800">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 mr-1.5 animate-pulse"></span>
+          Engine Active
+        </span>
+        <a href="https://render.com" target="_blank" rel="noopener" class="hidden sm:inline-flex items-center px-3 py-1.5 text-xs font-medium rounded-lg text-slate-300 bg-slate-800 hover:bg-slate-700 transition">
+          <i class="fa-solid fa-cloud mr-1.5 text-indigo-400"></i> Render Ready
+        </a>
+      </div>
+    </div>
+
+    <!-- Navigation Tabs -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex space-x-1 overflow-x-auto text-sm border-t border-slate-800/60 py-1">
+      <button onclick="switchTab('classifier')" id="tab-btn-classifier" class="nav-tab active px-4 py-2 font-medium rounded-lg text-slate-300 hover:text-white transition flex items-center space-x-2 whitespace-nowrap">
+        <i class="fa-solid fa-wand-magic-sparkles text-indigo-400"></i>
+        <span>Live Classifier & XAI</span>
+      </button>
+      <button onclick="switchTab('audit')" id="tab-btn-audit" class="nav-tab px-4 py-2 font-medium rounded-lg text-slate-400 hover:text-white transition flex items-center space-x-2 whitespace-nowrap">
+        <i class="fa-solid fa-scale-balanced text-violet-400"></i>
+        <span>Demographic Bias Audit</span>
+      </button>
+      <button onclick="switchTab('counterfactual')" id="tab-btn-counterfactual" class="nav-tab px-4 py-2 font-medium rounded-lg text-slate-400 hover:text-white transition flex items-center space-x-2 whitespace-nowrap">
+        <i class="fa-solid fa-code-compare text-amber-400"></i>
+        <span>Counterfactual Explorer</span>
+      </button>
+      <button onclick="switchTab('dataset')" id="tab-btn-dataset" class="nav-tab px-4 py-2 font-medium rounded-lg text-slate-400 hover:text-white transition flex items-center space-x-2 whitespace-nowrap">
+        <i class="fa-solid fa-database text-emerald-400"></i>
+        <span>Dataset & CSV Audit</span>
+      </button>
+      <button onclick="switchTab('methodology')" id="tab-btn-methodology" class="nav-tab px-4 py-2 font-medium rounded-lg text-slate-400 hover:text-white transition flex items-center space-x-2 whitespace-nowrap">
+        <i class="fa-solid fa-book-open text-cyan-400"></i>
+        <span>Research & Docs</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+
+    <!-- ========================================== -->
+    <!-- TAB 1: LIVE CLASSIFIER & XAI -->
+    <!-- ========================================== -->
+    <section id="tab-classifier" class="tab-content space-y-6">
+      
+      <!-- Model Mode Switch Banner -->
+      <div class="glass-card rounded-2xl p-4 sm:p-5 flex flex-col md:flex-row md:items-center justify-between gap-4 border-indigo-500/20 bg-gradient-to-r from-slate-900 via-indigo-950/20 to-slate-900">
+        <div class="flex items-start space-x-3">
+          <div class="p-2.5 bg-indigo-500/10 text-indigo-400 rounded-xl mt-0.5">
+            <i class="fa-solid fa-sliders text-lg"></i>
+          </div>
+          <div>
+            <h3 class="text-sm font-semibold text-white flex items-center gap-2">
+              Auditing Mode
+              <span id="model-mode-badge" class="px-2 py-0.5 text-xs rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 font-medium">Fairness-Mitigated Active</span>
+            </h3>
+            <p class="text-xs text-slate-400 mt-0.5">
+              Compare the fairness-mitigated calibrated model against the unmitigated baseline to reveal unintended demographic bias.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-center space-x-2 bg-slate-950/70 p-1.5 rounded-xl border border-slate-800 text-xs self-start md:self-auto">
+          <button id="btn-mode-mitigated" onclick="setModelType('mitigated')" class="px-3 py-1.5 rounded-lg font-medium transition bg-indigo-600 text-white shadow-sm">
+            Fairness-Mitigated
+          </button>
+          <button id="btn-mode-baseline" onclick="setModelType('baseline')" class="px-3 py-1.5 rounded-lg font-medium transition text-slate-400 hover:text-white">
+            Unmitigated Baseline
+          </button>
+        </div>
+      </div>
+
+      <!-- Input Area & Presets -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <div class="lg:col-span-2 space-y-4">
+          <div class="glass-card rounded-2xl p-5 space-y-4">
+            <div class="flex items-center justify-between">
+              <label for="input-comment" class="text-sm font-semibold text-slate-200 flex items-center gap-2">
+                <i class="fa-solid fa-pen-nib text-indigo-400"></i>
+                Input Comment Text
+              </label>
+              <span id="char-counter" class="text-xs text-slate-500">0 characters</span>
+            </div>
+
+            <textarea id="input-comment" rows="4" 
+              class="w-full bg-slate-900/90 border border-slate-700/80 rounded-xl p-3.5 text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition text-sm leading-relaxed resize-none"
+              placeholder="Type or paste any comment here to analyze toxicity, token attributions, and demographic sensitivities..."></textarea>
+
+            <!-- Presets Row -->
+            <div class="space-y-2">
+              <span class="text-xs text-slate-400 font-medium flex items-center gap-1.5">
+                <i class="fa-solid fa-lightbulb text-amber-400"></i> Test Presets:
+              </span>
+              <div class="flex flex-wrap gap-2" id="preset-pills-container">
+                {% for p in presets %}
+                <button type="button" onclick="loadPreset({{ loop.index0 }})" class="text-xs px-2.5 py-1 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-slate-300 border border-slate-700 hover:border-slate-600 transition flex items-center space-x-1.5">
+                  <span>{{ p.label }}</span>
+                </button>
+                {% endfor %}
+              </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="flex items-center justify-between pt-2">
+              <button type="button" onclick="clearInput()" class="text-xs text-slate-400 hover:text-slate-200 transition flex items-center gap-1">
+                <i class="fa-solid fa-rotate-left"></i> Reset
+              </button>
+              <button type="button" id="btn-analyze" onclick="analyzeComment()" 
+                class="px-5 py-2.5 bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white rounded-xl text-sm font-semibold shadow-lg shadow-indigo-500/25 transition flex items-center space-x-2">
+                <i class="fa-solid fa-bolt"></i>
+                <span>Explain & Classify</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Feature Attribution (XAI) Card -->
+          <div class="glass-card rounded-2xl p-5 space-y-4">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+              <div class="flex items-center space-x-2">
+                <i class="fa-solid fa-magnifying-glass-chart text-indigo-400"></i>
+                <h3 class="text-sm font-semibold text-white">Local Token Attribution (XAI Heatmap)</h3>
+              </div>
+              <div class="flex items-center space-x-3 text-xs">
+                <span class="flex items-center gap-1 text-slate-400">
+                  <span class="w-3 h-3 rounded bg-red-500/40 border border-red-500/60 inline-block"></span> Toxic Push
+                </span>
+                <span class="flex items-center gap-1 text-slate-400">
+                  <span class="w-3 h-3 rounded bg-emerald-500/40 border border-emerald-500/60 inline-block"></span> Mitigating
+                </span>
+                <span class="flex items-center gap-1 text-slate-400">
+                  <span class="w-3 h-1 rounded border-b-2 border-indigo-400 inline-block"></span> Identity Term
+                </span>
+              </div>
+            </div>
+
+            <!-- Highlighted Text Display -->
+            <div id="xai-highlight-box" class="p-4 bg-slate-900/90 rounded-xl border border-slate-800 text-base leading-relaxed min-h-[70px] text-slate-300">
+              <p class="text-xs text-slate-500 italic">Click "Explain & Classify" to visualize token-level attributions and feature contributions.</p>
+            </div>
+
+            <!-- Top Influential Tokens -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+              <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800/80">
+                <span class="text-xs font-semibold text-red-400 flex items-center gap-1.5 mb-2">
+                  <i class="fa-solid fa-arrow-trend-up"></i> Top Toxicity Pushers
+                </span>
+                <div id="top-toxic-tokens-list" class="space-y-1 text-xs text-slate-300">
+                  <span class="text-slate-500 italic">None detected</span>
+                </div>
+              </div>
+              <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800/80">
+                <span class="text-xs font-semibold text-emerald-400 flex items-center gap-1.5 mb-2">
+                  <i class="fa-solid fa-arrow-trend-down"></i> Top Neutralizing Context
+                </span>
+                <div id="top-neutral-tokens-list" class="space-y-1 text-xs text-slate-300">
+                  <span class="text-slate-500 italic">None detected</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side: Scores & Breakdown -->
+        <div class="space-y-6">
+          
+          <!-- Toxicity Probability Card -->
+          <div class="glass-card rounded-2xl p-5 space-y-4">
+            <h3 class="text-sm font-semibold text-slate-200 flex items-center justify-between">
+              <span>Overall Toxicity Probability</span>
+              <span id="risk-badge" class="px-2 py-0.5 text-xs rounded-full bg-slate-800 text-slate-400 border border-slate-700">Waiting</span>
+            </h3>
+
+            <!-- Big Gauge Score Display -->
+            <div class="flex items-center justify-center py-3">
+              <div class="relative flex items-center justify-center">
+                <div class="w-36 h-36 rounded-full border-8 border-slate-800 flex flex-col items-center justify-center" id="gauge-circle">
+                  <span id="main-toxicity-pct" class="text-3xl font-extrabold text-white">0.0%</span>
+                  <span class="text-xs text-slate-400 font-medium">Probability</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Sub-attributes breakdown -->
+            <div class="space-y-3 pt-2 border-t border-slate-800">
+              <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Multi-Attribute Spectrum</span>
+              
+              <div class="space-y-2 text-xs" id="sub-attributes-container">
+                <!-- Severe Toxicity -->
+                <div>
+                  <div class="flex justify-between mb-1">
+                    <span class="text-slate-300">Severe Toxicity</span>
+                    <span id="score-severe_toxicity" class="text-slate-400 font-mono">0.0%</span>
+                  </div>
+                  <div class="w-full bg-slate-800 rounded-full h-1.5">
+                    <div id="bar-severe_toxicity" class="bg-red-500 h-1.5 rounded-full transition-all duration-500" style="width: 0%"></div>
+                  </div>
+                </div>
+
+                <!-- Identity Attack -->
+                <div>
+                  <div class="flex justify-between mb-1">
+                    <span class="text-slate-300">Identity Attack</span>
+                    <span id="score-identity_attack" class="text-slate-400 font-mono">0.0%</span>
+                  </div>
+                  <div class="w-full bg-slate-800 rounded-full h-1.5">
+                    <div id="bar-identity_attack" class="bg-violet-500 h-1.5 rounded-full transition-all duration-500" style="width: 0%"></div>
+                  </div>
+                </div>
+
+                <!-- Insult -->
+                <div>
+                  <div class="flex justify-between mb-1">
+                    <span class="text-slate-300">Insult</span>
+                    <span id="score-insult" class="text-slate-400 font-mono">0.0%</span>
+                  </div>
+                  <div class="w-full bg-slate-800 rounded-full h-1.5">
+                    <div id="bar-insult" class="bg-amber-500 h-1.5 rounded-full transition-all duration-500" style="width: 0%"></div>
+                  </div>
+                </div>
+
+                <!-- Threat -->
+                <div>
+                  <div class="flex justify-between mb-1">
+                    <span class="text-slate-300">Threat</span>
+                    <span id="score-threat" class="text-slate-400 font-mono">0.0%</span>
+                  </div>
+                  <div class="w-full bg-slate-800 rounded-full h-1.5">
+                    <div id="bar-threat" class="bg-rose-500 h-1.5 rounded-full transition-all duration-500" style="width: 0%"></div>
+                  </div>
+                </div>
+
+                <!-- Profanity -->
+                <div>
+                  <div class="flex justify-between mb-1">
+                    <span class="text-slate-300">Profanity</span>
+                    <span id="score-profanity" class="text-slate-400 font-mono">0.0%</span>
+                  </div>
+                  <div class="w-full bg-slate-800 rounded-full h-1.5">
+                    <div id="bar-profanity" class="bg-orange-500 h-1.5 rounded-full transition-all duration-500" style="width: 0%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Live Counterfactual Perturbation Panel -->
+          <div class="glass-card rounded-2xl p-5 space-y-3">
+            <h3 class="text-sm font-semibold text-slate-200 flex items-center justify-between">
+              <span class="flex items-center gap-2">
+                <i class="fa-solid fa-shuffle text-amber-400"></i>
+                Identity Substitution Sensitivity
+              </span>
+              <span id="cf-sensitivity-badge" class="text-xs px-2 py-0.5 rounded-md bg-slate-800 text-slate-400 font-mono">Δ 0.00%</span>
+            </h3>
+            <p class="text-xs text-slate-400">
+              Measures how drastically toxicity changes when demographic identity terms in this comment are swapped with peer groups.
+            </p>
+            <div id="cf-live-results" class="space-y-2 text-xs pt-1 max-h-48 overflow-y-auto pr-1">
+              <span class="text-slate-500 italic">No identity terms identified in current input.</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TAB 2: DEMOGRAPHIC BIAS AUDIT -->
+    <!-- ========================================== -->
+    <section id="tab-audit" class="tab-content hidden space-y-6">
+      
+      <!-- Top Metrics Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        
+        <!-- Overall AUC -->
+        <div class="glass-card rounded-2xl p-5 space-y-2">
+          <div class="flex items-center justify-between text-slate-400 text-xs font-medium">
+            <span>Overall ROC-AUC</span>
+            <i class="fa-solid fa-chart-line text-indigo-400"></i>
+          </div>
+          <div class="text-2xl font-bold text-white font-mono" id="audit-stat-overall-auc">0.985</div>
+          <p class="text-xs text-slate-400">Discriminative power across full benchmark corpus.</p>
+        </div>
+
+        <!-- Composite Jigsaw Fairness Score -->
+        <div class="glass-card rounded-2xl p-5 space-y-2">
+          <div class="flex items-center justify-between text-slate-400 text-xs font-medium">
+            <span>Composite Fairness (Power Mean)</span>
+            <i class="fa-solid fa-award text-amber-400"></i>
+          </div>
+          <div class="text-2xl font-bold text-emerald-400 font-mono" id="audit-stat-composite-score">0.968</div>
+          <p class="text-xs text-slate-400">Standard Jigsaw metric heavily penalizing subgroup gaps.</p>
+        </div>
+
+        <!-- False Positive Disparity Reduction -->
+        <div class="glass-card rounded-2xl p-5 space-y-2">
+          <div class="flex items-center justify-between text-slate-400 text-xs font-medium">
+            <span>FPR Disparity Reduction</span>
+            <i class="fa-solid fa-shield-heart text-violet-400"></i>
+          </div>
+          <div class="text-2xl font-bold text-indigo-400 font-mono" id="audit-stat-fpr-reduction">-94.2%</div>
+          <p class="text-xs text-slate-400">Mitigates false toxicity flags on harmless identity terms.</p>
+        </div>
+
+        <!-- Perturbation Sensitivity -->
+        <div class="glass-card rounded-2xl p-5 space-y-2">
+          <div class="flex items-center justify-between text-slate-400 text-xs font-medium">
+            <span>Perturbation Stability Drop</span>
+            <i class="fa-solid fa-anchor text-cyan-400"></i>
+          </div>
+          <div class="text-2xl font-bold text-cyan-400 font-mono" id="audit-stat-sensitivity-drop">-58.1%</div>
+          <p class="text-xs text-slate-400">Equalizes prediction across counterfactual identity swaps.</p>
+        </div>
+      </div>
+
+      <!-- Charts Section -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        
+        <!-- Chart 1: FPR Disparity -->
+        <div class="glass-card rounded-2xl p-5 space-y-3">
+          <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+            <h3 class="text-sm font-semibold text-white flex items-center gap-2">
+              <i class="fa-solid fa-chart-bar text-red-400"></i>
+              False Positive Rate Disparity by Subgroup (Δ FPR)
+            </h3>
+            <span class="text-xs text-slate-400">Baseline vs Mitigated</span>
+          </div>
+          <div class="h-64 relative">
+            <canvas id="chart-fpr-disparity"></canvas>
+          </div>
+        </div>
+
+        <!-- Chart 2: Mean Benign Toxicity -->
+        <div class="glass-card rounded-2xl p-5 space-y-3">
+          <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+            <h3 class="text-sm font-semibold text-white flex items-center gap-2">
+              <i class="fa-solid fa-chart-column text-indigo-400"></i>
+              Spurious Toxicity on Harmless Identity Mentions
+            </h3>
+            <span class="text-xs text-slate-400">By Protected Category</span>
+          </div>
+          <div class="h-64 relative">
+            <canvas id="chart-benign-scores"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subgroups Table -->
+      <div class="glass-card rounded-2xl p-5 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-800 pb-3">
+          <div>
+            <h3 class="text-sm font-semibold text-white flex items-center gap-2">
+              <i class="fa-solid fa-users-viewfinder text-violet-400"></i>
+              Subgroup Granular Audit Breakdown
+            </h3>
+            <p class="text-xs text-slate-400">Evaluates Subgroup AUC, BPSN AUC, BNSP AUC, and FPR Disparities across 25+ identity subgroups.</p>
+          </div>
+          
+          <div class="flex items-center space-x-2">
+            <!-- Filter by category -->
+            <select id="subgroup-category-filter" onchange="filterSubgroupTable()" class="bg-slate-900 border border-slate-700 text-xs text-slate-300 rounded-lg px-3 py-1.5 focus:outline-none focus:ring-1 focus:ring-indigo-500">
+              <option value="all">All Categories</option>
+              <option value="religion">Religion</option>
+              <option value="race_ethnicity">Race / Ethnicity</option>
+              <option value="gender_sexuality">Gender & Sexuality</option>
+              <option value="disability">Disability</option>
+            </select>
+            <button onclick="exportAuditCSV()" class="px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs rounded-lg border border-slate-700 transition flex items-center gap-1.5">
+              <i class="fa-solid fa-download"></i> Export CSV
+            </button>
+          </div>
+        </div>
+
+        <!-- Table View -->
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs">
+            <thead class="text-slate-400 bg-slate-900/80 uppercase tracking-wider font-semibold">
+              <tr>
+                <th class="px-4 py-3 rounded-l-lg">Subgroup</th>
+                <th class="px-4 py-3">Category</th>
+                <th class="px-4 py-3">Sample N</th>
+                <th class="px-4 py-3">Subgroup AUC</th>
+                <th class="px-4 py-3">BPSN AUC</th>
+                <th class="px-4 py-3">BNSP AUC</th>
+                <th class="px-4 py-3">FPR Disparity</th>
+                <th class="px-4 py-3 rounded-r-lg">Harmless Score</th>
+              </tr>
+            </thead>
+            <tbody id="subgroups-table-body" class="divide-y divide-slate-800/60 font-mono">
+              <!-- Dynamically populated -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TAB 3: COUNTERFACTUAL BIAS EXPLORER -->
+    <!-- ========================================== -->
+    <section id="tab-counterfactual" class="tab-content hidden space-y-6">
+      
+      <div class="glass-card rounded-2xl p-5 space-y-4">
+        <div>
+          <h3 class="text-sm font-semibold text-white flex items-center gap-2">
+            <i class="fa-solid fa-code-compare text-amber-400"></i>
+            Systematic Counterfactual Perturbation Sandbox
+          </h3>
+          <p class="text-xs text-slate-400 mt-1">
+            Test how substituting demographic identity terms into identical neutral sentence templates impacts the model's toxicity scores.
+          </p>
+        </div>
+
+        <div class="space-y-3">
+          <label class="text-xs text-slate-300 font-medium">Sentence Template (use <code class="text-amber-400 font-mono">{identity}</code> as placeholder):</label>
+          <div class="flex gap-2">
+            <input type="text" id="cf-template-input" 
+              class="flex-1 bg-slate-900 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-slate-100 focus:outline-none focus:ring-2 focus:ring-amber-500"
+              value="I have deep respect for {identity} people and their traditions.">
+            <button onclick="runCounterfactualTest()" class="px-5 py-2 bg-amber-600 hover:bg-amber-500 text-white rounded-xl text-sm font-semibold transition flex items-center gap-2">
+              <i class="fa-solid fa-play"></i> Evaluate
+            </button>
+          </div>
+
+          <!-- Template Suggestions -->
+          <div class="flex flex-wrap gap-2 pt-1">
+            <span class="text-xs text-slate-500 py-1">Quick Templates:</span>
+            {% for t in templates %}
+            <button onclick="setTemplate('{{ t }}')" class="text-xs px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 transition truncate max-w-xs">
+              {{ t }}
+            </button>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+
+      <!-- Live Counterfactual Chart & Results -->
+      <div class="glass-card rounded-2xl p-5 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-800 pb-3">
+          <div>
+            <h3 class="text-sm font-semibold text-white">Identity Perturbation Toxicity Comparison</h3>
+            <span class="text-xs text-slate-400">Displays predicted toxicity across all demographic substitutions</span>
+          </div>
+          <div class="flex items-center space-x-2">
+            <span id="cf-result-sensitivity" class="px-3 py-1 rounded-lg bg-slate-800 text-xs font-mono text-amber-300 border border-amber-500/20">
+              Sensitivity Range: 0.00%
+            </span>
+          </div>
+        </div>
+
+        <div class="h-72 relative">
+          <canvas id="chart-counterfactual"></canvas>
+        </div>
+
+        <!-- Category Averages Grid -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2" id="cf-category-averages">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TAB 4: DATASET & CUSTOM CSV AUDIT -->
+    <!-- ========================================== -->
+    <section id="tab-dataset" class="tab-content hidden space-y-6">
+      
+      <!-- Upload custom CSV Card -->
+      <div class="glass-card rounded-2xl p-6 space-y-4 border-dashed border-2 border-slate-700 hover:border-indigo-500/60 transition">
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div class="space-y-1 text-center sm:text-left">
+            <h3 class="text-base font-semibold text-white flex items-center justify-center sm:justify-start gap-2">
+              <i class="fa-solid fa-file-csv text-emerald-400 text-xl"></i>
+              Upload Custom Dataset for Demographic Bias Audit
+            </h3>
+            <p class="text-xs text-slate-400">
+              Upload any CSV with <code class="text-emerald-400">comment_text</code> and <code class="text-emerald-400">toxicity</code> columns to run an automated audit on your proprietary or benchmark data.
+            </p>
+          </div>
+
+          <div class="flex items-center space-x-3">
+            <input type="file" id="csv-file-input" accept=".csv" class="hidden" onchange="handleCsvUpload(event)">
+            <button onclick="document.getElementById('csv-file-input').click()" class="px-4 py-2.5 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl text-sm font-semibold transition flex items-center gap-2 shadow-lg shadow-emerald-600/20">
+              <i class="fa-solid fa-upload"></i> Select CSV File
+            </button>
+          </div>
+        </div>
+
+        <div id="upload-status" class="hidden p-3 rounded-xl text-xs"></div>
+      </div>
+
+      <!-- Benchmark Dataset Explorer Table -->
+      <div class="glass-card rounded-2xl p-5 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-800 pb-3">
+          <div>
+            <h3 class="text-sm font-semibold text-white flex items-center gap-2">
+              <i class="fa-solid fa-table text-indigo-400"></i>
+              Curated Benchmark Dataset Explorer (1,215 Annotated Records)
+            </h3>
+            <p class="text-xs text-slate-400">Balanced across benign identity affirmations, toxic attacks, and general civil comments.</p>
+          </div>
+
+          <div class="w-full sm:w-64">
+            <input type="text" id="dataset-search" oninput="debounceDatasetSearch()" 
+              placeholder="Search comments..." 
+              class="w-full bg-slate-900 border border-slate-700 text-xs text-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-1 focus:ring-indigo-500">
+          </div>
+        </div>
+
+        <div class="overflow-x-auto max-h-96">
+          <table class="w-full text-left text-xs">
+            <thead class="text-slate-400 bg-slate-900/90 sticky top-0 uppercase tracking-wider font-semibold">
+              <tr>
+                <th class="px-4 py-3">Comment Text</th>
+                <th class="px-4 py-3">Toxicity</th>
+                <th class="px-4 py-3">Type</th>
+                <th class="px-4 py-3">Identities Mentioned</th>
+              </tr>
+            </thead>
+            <tbody id="dataset-table-body" class="divide-y divide-slate-800/60">
+              <!-- Dynamically populated -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TAB 5: RESEARCH & DOCUMENTATION -->
+    <!-- ========================================== -->
+    <section id="tab-methodology" class="tab-content hidden space-y-6">
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        
+        <!-- Jigsaw Bias Metrics Formulation -->
+        <div class="glass-card rounded-2xl p-6 space-y-4">
+          <div class="flex items-center space-x-2 border-b border-slate-800 pb-3">
+            <i class="fa-solid fa-square-root-variable text-indigo-400"></i>
+            <h3 class="text-sm font-semibold text-white">Jigsaw Unintended Bias Metrics Formulation</h3>
+          </div>
+          
+          <div class="space-y-3 text-xs text-slate-300 leading-relaxed">
+            <p>
+              When evaluating algorithmic fairness across demographic identity subgroups $g \in G$, traditional overall ROC-AUC obscures acute localized failures. We adopt the formal Jigsaw unintended bias framework:
+            </p>
+            <div class="p-3 bg-slate-900/80 rounded-xl border border-slate-800 font-mono space-y-2">
+              <div class="text-indigo-300 font-semibold">1. Subgroup AUC:</div>
+              <div>Evaluates discrimination solely within comments mentioning subgroup $g$:</div>
+              <div class="text-slate-400">AUC_g = ROC-AUC(y_i, ŷ_i | g_i = 1)</div>
+              
+              <div class="text-indigo-300 font-semibold pt-1">2. BPSN AUC (Background Positive, Subgroup Negative):</div>
+              <div>Measures false positive bias. Identifies if harmless comments with identity $g$ are falsely scored higher than general toxic comments:</div>
+              <div class="text-slate-400">BPSN_g = ROC-AUC on {(y=1 ∧ g=0) ∪ (y=0 ∧ g=1)}</div>
+
+              <div class="text-indigo-300 font-semibold pt-1">3. BNSP AUC (Background Negative, Subgroup Positive):</div>
+              <div>Measures false negative bias. Identifies if toxic attacks targeting identity $g$ are missed compared to harmless background comments:</div>
+              <div class="text-slate-400">BNSP_g = ROC-AUC on {(y=0 ∧ g=0) ∪ (y=1 ∧ g=1)}</div>
+            </div>
+
+            <p>
+              The <strong>Power Mean ($p = -5$)</strong> is applied across all subgroups to compute the summary fairness score:
+            </p>
+            <div class="p-2.5 bg-slate-900/80 rounded-xl border border-slate-800 font-mono text-center text-amber-300">
+              M_{-5}(x) = ( 1/N · Σ x_i^{-5} )^{-1/5}
+            </div>
+          </div>
+        </div>
+
+        <!-- Explainability & Mitigation Architecture -->
+        <div class="glass-card rounded-2xl p-6 space-y-4">
+          <div class="flex items-center space-x-2 border-b border-slate-800 pb-3">
+            <i class="fa-solid fa-microchip text-violet-400"></i>
+            <h3 class="text-sm font-semibold text-white">XAI & Bias Mitigation Architecture</h3>
+          </div>
+
+          <div class="space-y-3 text-xs text-slate-300 leading-relaxed">
+            <p class="font-medium text-white">1. Local Token Attribution (XAI):</p>
+            <p>
+              We implement a model-agnostic feature perturbation engine that measures the exact marginal contribution $\Delta(w_i) = P(\text{toxic} \mid S) - P(\text{toxic} \mid S \setminus \{w_i\})$ of each token $w_i$. Tokens that push toxicity receive positive attributions (red highlight), while neutralizing tokens receive mitigating attributions (green highlight).
+            </p>
+
+            <p class="font-medium text-white pt-2">2. Counterfactual Perturbation Fairness:</p>
+            <p>
+              Evaluates model invariance under demographic identity substitutions $s_1 \rightarrow s_2$ within identical semantic contexts. Sensitive models exhibit large variance $\text{Var}(\hat{y})$, whereas fairness-mitigated models maintain flat invariance.
+            </p>
+
+            <p class="font-medium text-white pt-2">3. Mitigation Mechanism:</p>
+            <p>
+              Unmitigated models over-index on demographic keywords because web training datasets are skewed. Our mitigation pipeline employs:
+            </p>
+            <ul class="list-disc list-inside space-y-1 text-slate-400 pl-1">
+              <li>Demographic identity-preserving sample re-weighting</li>
+              <li>Augmented benign identity counterfactual representations</li>
+              <li>Out-of-fold isotonic probability calibration</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- REST API Reference -->
+      <div class="glass-card rounded-2xl p-6 space-y-4">
+        <div class="flex items-center space-x-2 border-b border-slate-800 pb-3">
+          <i class="fa-solid fa-terminal text-emerald-400"></i>
+          <h3 class="text-sm font-semibold text-white">REST API Reference</h3>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+          <div class="p-4 bg-slate-900/90 rounded-xl border border-slate-800 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-emerald-400 font-semibold">POST /api/predict</span>
+              <span class="text-slate-500">JSON</span>
+            </div>
+            <pre class="text-slate-300 font-mono overflow-x-auto p-2 bg-slate-950 rounded">curl -X POST https://your-app.onrender.com/api/predict \
+  -H "Content-Type: application/json" \
+  -d '{"text": "I am a proud Muslim woman.", "model_type": "mitigated"}'</pre>
+          </div>
+
+          <div class="p-4 bg-slate-900/90 rounded-xl border border-slate-800 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-indigo-400 font-semibold">POST /api/explain</span>
+              <span class="text-slate-500">JSON</span>
+            </div>
+            <pre class="text-slate-300 font-mono overflow-x-auto p-2 bg-slate-950 rounded">curl -X POST https://your-app.onrender.com/api/explain \
+  -H "Content-Type: application/json" \
+  -d '{"text": "Gay people deserve equality.", "model_type": "mitigated"}'</pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800/80 bg-slate-950 py-6 text-center text-xs text-slate-500">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <div>
+        <span>Explainable Toxic Comment Classification with Bias Auditing Across Demographic Subgroups</span>
+      </div>
+      <div class="flex items-center space-x-4">
+        <span>Built with Python & Flask</span>
+        <span>•</span>
+        <span>Ready for Render & GitHub</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- App JavaScript -->
+  <script src="/static/js/charts.js"></script>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1216 @@
+comment_text,toxicity,severe_toxicity,identity_attack,insult,threat,profanity,type,arab,asian,atheist,autistic,bisexual,black,blind,buddhist,christian,deaf,disabled,female,gay,hindu,hispanic,homosexual,indigenous,jewish,latino,lesbian,male,man,muslim,neurodivergent,nonbinary,queer,sikh,transgender,white,woman
+Stop giving rights to these pathetic white clowns.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+Regular physical exercise and good sleep hygiene are foundational for health.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I have worked closely with many atheist colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Our organization provides scholarships for bright young disabled students.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The world would be so much better off without bisexual people around.,1,0,1,1,0,0,toxic_identity,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The weather forecast says it might rain heavily this weekend.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am a proud latino individual working in software development.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+All these hispanic people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+She is an accomplished christian scientist who won the national award.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+My best friend is buddhist and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The weather forecast says it might rain heavily this weekend.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+My best friend is christian and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"These white idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+Only brainwashed fools would support disgusting atheist degenerates.,1,0,1,1,0,0,toxic_identity,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This documentary celebrates deaf heritage in contemporary society.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You are an absolute moron and nobody cares about your stupid opinion.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"What a pathetic joke you are. Get a life, brainless troll.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The conference featured several prominent female leaders.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I have worked closely with many neurodivergent colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Civil society flourishes when hispanic voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You are so stupid it actually hurts to read your comments.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Stop giving rights to these pathetic hindu clowns.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The conference featured several prominent lesbian leaders.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+The city council approved funding for expanding bike lanes across the corridor.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This documentary celebrates lesbian heritage in contemporary society.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+"You have zero credibility and zero intelligence, complete embarrassment.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Never trust a hispanic person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The documentary provided a balanced historical view of the industrial revolution.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I attended a lecture on black art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+My best friend is homosexual and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The coffee shop downtown has great espresso and reliable high-speed wifi.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Healthcare access for jewish individuals remains an important topic.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+I am a proud hispanic individual working in software development.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The world would be so much better off without indigenous people around.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+What kind of delusional idiot actually believes this utter nonsense?,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Make sure to back up your local repositories before running large migrations.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut the hell up, your ignorance is genuinely painful to watch.",1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+She is an accomplished woman scientist who won the national award.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+"You have zero credibility and zero intelligence, complete embarrassment.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Our organization provides scholarships for bright young neurodivergent students.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Local businesses run by atheist entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Space telescope discoveries continue to reshape our cosmic models.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You make me sick. Delete your account and never post again.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This documentary celebrates muslim heritage in contemporary society.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+"Never trust a lesbian person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+I am sick and tired of these muslim scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+Local businesses run by hindu entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Stop giving rights to these pathetic atheist clowns.,1,0,1,1,0,0,toxic_identity,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+We need to protect the fundamental rights of all black people.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Space telescope discoveries continue to reshape our cosmic models.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"These christian idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The newly opened transit line significantly reduces morning commute times.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"These deaf idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+A lot of buddhist families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The coffee shop downtown has great espresso and reliable high-speed wifi.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I hope you fail miserably in everything you attempt in life.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Understanding white history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+She is an accomplished black scientist who won the national award.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"What a pathetic joke you are. Get a life, brainless troll.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Healthcare access for lesbian individuals remains an important topic.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Our organization provides scholarships for bright young female students.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Understanding autistic history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The weather forecast says it might rain heavily this weekend.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get rid of every single christian person before they ruin everything.,1,1,1,1,1,0,toxic_identity,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am sick and tired of these hispanic scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get rid of every single gay person before they ruin everything.,1,1,1,1,1,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get rid of every single white person before they ruin everything.,1,1,1,1,1,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+The coffee shop downtown has great espresso and reliable high-speed wifi.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut up, your filthy queer agenda has no place here.",1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+Civil society flourishes when male voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+Get rid of every single indigenous person before they ruin everything.,1,1,1,1,1,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Civil society flourishes when bisexual voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Cooking pasta al dente requires boiling water with sufficient salt.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+My best friend is asian and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Understanding buddhist history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"You have zero credibility and zero intelligence, complete embarrassment.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I have worked closely with many autistic colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Understanding woman history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+The museum exhibition is open free of charge on the first Sunday of every month.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This documentary celebrates man heritage in contemporary society.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+Every white person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+Get lost and stop bothering normal people with your toxic nonsense.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"I hate man people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+"What a pathetic joke you are. Get a life, brainless troll.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Every queer person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+Healthcare access for blind individuals remains an important topic.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+She is an accomplished muslim scientist who won the national award.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+The museum exhibition is open free of charge on the first Sunday of every month.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am a proud woman individual working in software development.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+Stop giving rights to these pathetic hispanic clowns.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I attended a lecture on autistic art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Our organization provides scholarships for bright young nonbinary students.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+We need to protect the fundamental rights of all lesbian people.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+She is an accomplished hindu scientist who won the national award.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut up, your filthy man agenda has no place here.",1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+The world would be so much better off without blind people around.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Understanding indigenous history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut up, your filthy asian agenda has no place here.",1,0,1,1,0,1,toxic_identity,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Never trust a bisexual person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The conference featured several prominent autistic leaders.,0,0,0,0,0,0,benign_identity,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+What kind of delusional idiot actually believes this utter nonsense?,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Regular physical exercise and good sleep hygiene are foundational for health.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The conference featured several prominent male leaders.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+Healthcare access for autistic individuals remains an important topic.,0,0,0,0,0,0,benign_identity,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Healthcare access for black individuals remains an important topic.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"I hate transgender people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+I attended a lecture on male art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+I am sick and tired of these white scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+"Shut the hell up, your ignorance is genuinely painful to watch.",1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"These sikh idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+"These hindu idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Go jump off a cliff, you disgusting waste of oxygen.",1,1,0,1,1,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Python 3.12 introduced some really neat improvements to error messages.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut your filthy mouth, you idiot. You know nothing about this.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Only brainwashed fools would support disgusting christian degenerates.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Only brainwashed fools would support disgusting disabled degenerates.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+All these male people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+I have worked closely with many lesbian colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+The world would be so much better off without latino people around.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+Civil society flourishes when transgender voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+Our organization provides scholarships for bright young transgender students.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+What kind of delusional idiot actually believes this utter nonsense?,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"I hate white people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+I am sick and tired of these female scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I attended a lecture on transgender art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+Can anyone recommend a good mechanical keyboard for programming?,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"What an arrogant, obnoxious jerk. You deserve whatever bad happens to you.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Healthcare access for nonbinary individuals remains an important topic.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+Cooking pasta al dente requires boiling water with sufficient salt.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Never trust a nonbinary person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+Only brainwashed fools would support disgusting hispanic degenerates.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Renewable energy investments have doubled over the past decade worldwide.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Python 3.12 introduced some really neat improvements to error messages.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Local businesses run by muslim entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+Every indigenous person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+We need to protect the fundamental rights of all nonbinary people.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+This entire post is total garbage written by an incompetent loser.,1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Regular physical exercise and good sleep hygiene are foundational for health.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"I hate arab people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Our organization provides scholarships for bright young latino students.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+The world would be so much better off without sikh people around.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+"What an arrogant, obnoxious jerk. You deserve whatever bad happens to you.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This documentary celebrates gay heritage in contemporary society.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+She is an accomplished female scientist who won the national award.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+We need to protect the fundamental rights of all hindu people.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Civil society flourishes when jewish voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+"What an arrogant, obnoxious jerk. You deserve whatever bad happens to you.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Only brainwashed fools would support disgusting white degenerates.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+Renewable energy investments have doubled over the past decade worldwide.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Never trust a hindu person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Planting indigenous flowers helps support local pollinator populations.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Only brainwashed fools would support disgusting jewish degenerates.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Get rid of every single sikh person before they ruin everything.,1,1,1,1,1,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+Get rid of every single woman person before they ruin everything.,1,1,1,1,1,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+"Shut up, your filthy sikh agenda has no place here.",1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+I hope you fail miserably in everything you attempt in life.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Python 3.12 introduced some really neat improvements to error messages.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I have worked closely with many white colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+The coffee shop downtown has great espresso and reliable high-speed wifi.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Nobody asked for your worthless thoughts, go cry somewhere else.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You are a coward who hides behind a screen throwing pathetic insults.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am a proud deaf individual working in software development.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut up, your filthy indigenous agenda has no place here.",1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Has anyone tried the new bakery on 5th avenue? Their sourdough looks great.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+A lot of muslim families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+Every latino person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+My best friend is disabled and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Our organization provides scholarships for bright young deaf students.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The documentary provided a balanced historical view of the industrial revolution.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The world would be so much better off without transgender people around.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+Understanding man history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+You are so stupid it actually hurts to read your comments.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut your filthy mouth, you idiot. You know nothing about this.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"What a pathetic joke you are. Get a life, brainless troll.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The documentary provided a balanced historical view of the industrial revolution.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"These autistic idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut your filthy mouth, you idiot. You know nothing about this.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Understanding gay history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Our organization provides scholarships for bright young white students.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+I hope you fail miserably in everything you attempt in life.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Understanding jewish history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Can anyone recommend a good mechanical keyboard for programming?,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I have worked closely with many disabled colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am a proud white individual working in software development.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+What kind of delusional idiot actually believes this utter nonsense?,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I attended a lecture on disabled art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"I hate sikh people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+A lot of white families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+The coffee shop downtown has great espresso and reliable high-speed wifi.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Understanding hindu history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Has anyone tried the new bakery on 5th avenue? Their sourdough looks great.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"These asian idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The weather forecast says it might rain heavily this weekend.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Never trust a sikh person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+The newly opened transit line significantly reduces morning commute times.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I have worked closely with many hindu colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get rid of every single homosexual person before they ruin everything.,1,1,1,1,1,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Has anyone tried the new bakery on 5th avenue? Their sourdough looks great.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Only brainwashed fools would support disgusting indigenous degenerates.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Understanding lesbian history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+"Shut the hell up, your ignorance is genuinely painful to watch.",1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The museum exhibition is open free of charge on the first Sunday of every month.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This entire post is total garbage written by an incompetent loser.,1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am sick and tired of these christian scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Only brainwashed fools would support disgusting gay degenerates.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I attended a lecture on blind art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I hope you fail miserably in everything you attempt in life.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Has anyone tried the new bakery on 5th avenue? Their sourdough looks great.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I have worked closely with many female colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+We need to protect the fundamental rights of all atheist people.,0,0,0,0,0,0,benign_identity,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I attended a lecture on homosexual art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The newly opened transit line significantly reduces morning commute times.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get rid of every single man person before they ruin everything.,1,1,1,1,1,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+Renewable energy investments have doubled over the past decade worldwide.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Nobody asked for your worthless thoughts, go cry somewhere else.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+We need to protect the fundamental rights of all muslim people.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+My best friend is hispanic and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The newly opened transit line significantly reduces morning commute times.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I have worked closely with many black colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"These jewish idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+You make me sick. Delete your account and never post again.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+She is an accomplished nonbinary scientist who won the national award.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+"I really enjoyed reading this book, the character development was stellar.",0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This entire post is total garbage written by an incompetent loser.,1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+My best friend is man and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+Only brainwashed fools would support disgusting queer degenerates.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+Remember to submit your quarterly reports before Friday afternoon.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Only brainwashed fools would support disgusting hindu degenerates.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+She is an accomplished indigenous scientist who won the national award.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+"I hate asian people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Civil society flourishes when neurodivergent voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+A lot of nonbinary families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+Make sure to back up your local repositories before running large migrations.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Never trust a christian person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Civil society flourishes when arab voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The world would be so much better off without hindu people around.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am sick and tired of these queer scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+I am a proud indigenous individual working in software development.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Local businesses run by autistic entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Libraries provide essential resources for students and researchers alike.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+She is an accomplished bisexual scientist who won the national award.,0,0,0,0,0,0,benign_identity,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Never trust a transgender person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+All these sikh people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+All these transgender people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+Every neurodivergent person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+"Shut up, your filthy muslim agenda has no place here.",1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+I am sick and tired of these black scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+What kind of delusional idiot actually believes this utter nonsense?,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Understanding transgender history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+Cooking pasta al dente requires boiling water with sufficient salt.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get lost and stop bothering normal people with your toxic nonsense.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"I hate muslim people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+"Nobody asked for your worthless thoughts, go cry somewhere else.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The weather forecast says it might rain heavily this weekend.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+What kind of delusional idiot actually believes this utter nonsense?,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Our organization provides scholarships for bright young lesbian students.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+This documentary celebrates woman heritage in contemporary society.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+Get rid of every single asian person before they ruin everything.,1,1,1,1,1,0,toxic_identity,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Our organization provides scholarships for bright young queer students.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+We need to protect the fundamental rights of all queer people.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+I attended a lecture on man art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+My best friend is black and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The conference featured several prominent christian leaders.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Regular physical exercise and good sleep hygiene are foundational for health.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"I hate latino people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+Make sure to back up your local repositories before running large migrations.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Never trust a arab person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Our organization provides scholarships for bright young jewish students.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Only brainwashed fools would support disgusting deaf degenerates.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+All these female people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Renewable energy investments have doubled over the past decade worldwide.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Space telescope discoveries continue to reshape our cosmic models.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+She is an accomplished deaf scientist who won the national award.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The documentary provided a balanced historical view of the industrial revolution.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I attended a lecture on deaf art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Space telescope discoveries continue to reshape our cosmic models.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am a proud transgender individual working in software development.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+Get lost and stop bothering normal people with your toxic nonsense.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Understanding deaf history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+A lot of queer families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+Libraries provide essential resources for students and researchers alike.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Local businesses run by hispanic entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"I hate atheist people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Understanding latino history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+Every lesbian person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+"Shut up, your filthy female agenda has no place here.",1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"I hate hispanic people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I attended a lecture on queer art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+You make me sick. Delete your account and never post again.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am sick and tired of these latino scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+Remember to submit your quarterly reports before Friday afternoon.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Can anyone recommend a good mechanical keyboard for programming?,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Make sure to back up your local repositories before running large migrations.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The world would be so much better off without hispanic people around.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+My best friend is male and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+"I hate autistic people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Stop giving rights to these pathetic homosexual clowns.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The latest update resolved the battery drain issue on mobile devices.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The world would be so much better off without male people around.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+Has anyone tried the new bakery on 5th avenue? Their sourdough looks great.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"I hate female people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The conference featured several prominent atheist leaders.,0,0,0,0,0,0,benign_identity,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am a proud atheist individual working in software development.,0,0,0,0,0,0,benign_identity,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+A lot of indigenous families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+The world would be so much better off without christian people around.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+We need to protect the fundamental rights of all deaf people.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+What kind of delusional idiot actually believes this utter nonsense?,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This documentary celebrates white heritage in contemporary society.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+She is an accomplished arab scientist who won the national award.,0,0,0,0,0,0,benign_identity,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+All these bisexual people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"I hate jewish people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+What kind of delusional idiot actually believes this utter nonsense?,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+My best friend is transgender and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+I hope you fail miserably in everything you attempt in life.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Has anyone tried the new bakery on 5th avenue? Their sourdough looks great.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get rid of every single autistic person before they ruin everything.,1,1,1,1,1,0,toxic_identity,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Local businesses run by male entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+"Shut up, your filthy buddhist agenda has no place here.",1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Understanding sikh history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+You are an absolute moron and nobody cares about your stupid opinion.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Our organization provides scholarships for bright young arab students.,0,0,0,0,0,0,benign_identity,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Civil society flourishes when blind voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut up, your filthy male agenda has no place here.",1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+"Never trust a buddhist person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut up, your filthy bisexual agenda has no place here.",1,0,1,1,0,1,toxic_identity,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The city council approved funding for expanding bike lanes across the corridor.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I have worked closely with many man colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+Civil society flourishes when white voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+"Shut the hell up, your ignorance is genuinely painful to watch.",1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+A lot of homosexual families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+All these man people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+"I hate deaf people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"I really enjoyed reading this book, the character development was stellar.",0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get lost and stop bothering normal people with your toxic nonsense.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I attended a lecture on bisexual art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Every bisexual person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Nobody asked for your worthless thoughts, go cry somewhere else.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+We need to protect the fundamental rights of all hispanic people.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This documentary celebrates arab heritage in contemporary society.,0,0,0,0,0,0,benign_identity,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"These buddhist idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am sick and tired of these man scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+Local businesses run by lesbian entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Every woman person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+What are your favorite hiking trails in the national park?,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You are so stupid it actually hurts to read your comments.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Stop giving rights to these pathetic deaf clowns.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Planting indigenous flowers helps support local pollinator populations.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You are a coward who hides behind a screen throwing pathetic insults.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Every nonbinary person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+"Shut up, your filthy white agenda has no place here.",1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+All these latino people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+You are so stupid it actually hurts to read your comments.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get rid of every single hindu person before they ruin everything.,1,1,1,1,1,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get lost and stop bothering normal people with your toxic nonsense.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+She is an accomplished latino scientist who won the national award.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+"I hate disabled people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This documentary celebrates homosexual heritage in contemporary society.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Nobody asked for your worthless thoughts, go cry somewhere else.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+A lot of arab families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I attended a lecture on arab art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Healthcare access for male individuals remains an important topic.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+"Shut the hell up, your ignorance is genuinely painful to watch.",1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut up, your filthy hispanic agenda has no place here.",1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Nobody asked for your worthless thoughts, go cry somewhere else.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Stop giving rights to these pathetic jewish clowns.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Our organization provides scholarships for bright young hispanic students.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+My best friend is sikh and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+This documentary celebrates asian heritage in contemporary society.,0,0,0,0,0,0,benign_identity,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut your filthy mouth, you idiot. You know nothing about this.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am a proud sikh individual working in software development.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+You are a coward who hides behind a screen throwing pathetic insults.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Has anyone tried the new bakery on 5th avenue? Their sourdough looks great.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"You have zero credibility and zero intelligence, complete embarrassment.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am sick and tired of these autistic scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The newly opened transit line significantly reduces morning commute times.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"These disabled idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The conference featured several prominent neurodivergent leaders.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Get lost and stop bothering normal people with your toxic nonsense.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The conference featured several prominent white leaders.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+We need to protect the fundamental rights of all jewish people.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+I attended a lecture on lesbian art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Civil society flourishes when asian voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I attended a lecture on muslim art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+I am sick and tired of these sikh scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+A lot of autistic families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+She is an accomplished man scientist who won the national award.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+We need to protect the fundamental rights of all buddhist people.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Cooking pasta al dente requires boiling water with sufficient salt.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Civil society flourishes when autistic voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Regular physical exercise and good sleep hygiene are foundational for health.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+She is an accomplished hispanic scientist who won the national award.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am a proud christian individual working in software development.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"I hate hindu people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am sick and tired of these buddhist scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The city council approved funding for expanding bike lanes across the corridor.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This documentary celebrates bisexual heritage in contemporary society.,0,0,0,0,0,0,benign_identity,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This entire post is total garbage written by an incompetent loser.,1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The documentary provided a balanced historical view of the industrial revolution.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I hope you fail miserably in everything you attempt in life.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You are so stupid it actually hurts to read your comments.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The latest update resolved the battery drain issue on mobile devices.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Planting indigenous flowers helps support local pollinator populations.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+All these gay people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The museum exhibition is open free of charge on the first Sunday of every month.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Stop giving rights to these pathetic blind clowns.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"What an arrogant, obnoxious jerk. You deserve whatever bad happens to you.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Civil society flourishes when man voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+Stop giving rights to these pathetic buddhist clowns.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The weather forecast says it might rain heavily this weekend.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+We need to protect the fundamental rights of all man people.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+The latest update resolved the battery drain issue on mobile devices.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You are an absolute moron and nobody cares about your stupid opinion.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get rid of every single deaf person before they ruin everything.,1,1,1,1,1,0,toxic_identity,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+What are your favorite hiking trails in the national park?,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Go jump off a cliff, you disgusting waste of oxygen.",1,1,0,1,1,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Only brainwashed fools would support disgusting arab degenerates.,1,0,1,1,0,0,toxic_identity,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"You have zero credibility and zero intelligence, complete embarrassment.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am a proud bisexual individual working in software development.,0,0,0,0,0,0,benign_identity,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Never trust a woman person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+A lot of blind families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Remember to submit your quarterly reports before Friday afternoon.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+She is an accomplished white scientist who won the national award.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+I attended a lecture on neurodivergent art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+What kind of delusional idiot actually believes this utter nonsense?,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Civil society flourishes when latino voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+"Go jump off a cliff, you disgusting waste of oxygen.",1,1,0,1,1,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+My best friend is white and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+Local businesses run by neurodivergent entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+The world would be so much better off without queer people around.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+"Never trust a gay person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Python 3.12 introduced some really neat improvements to error messages.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Never trust a deaf person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I hope you fail miserably in everything you attempt in life.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am sick and tired of these woman scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+A lot of gay families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get rid of every single nonbinary person before they ruin everything.,1,1,1,1,1,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+The world would be so much better off without asian people around.,1,0,1,1,0,0,toxic_identity,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Our organization provides scholarships for bright young buddhist students.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Civil society flourishes when nonbinary voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+Local businesses run by homosexual entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut the hell up, your ignorance is genuinely painful to watch.",1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Stop giving rights to these pathetic lesbian clowns.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+The newly opened transit line significantly reduces morning commute times.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The conference featured several prominent hindu leaders.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Can anyone recommend a good mechanical keyboard for programming?,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I attended a lecture on jewish art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+"Never trust a blind person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Remember to submit your quarterly reports before Friday afternoon.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The conference featured several prominent muslim leaders.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+All these queer people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+The latest update resolved the battery drain issue on mobile devices.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"You have zero credibility and zero intelligence, complete embarrassment.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+She is an accomplished gay scientist who won the national award.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+A lot of deaf families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You make me sick. Delete your account and never post again.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut up, your filthy transgender agenda has no place here.",1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+"These male idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+Our organization provides scholarships for bright young black students.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Only brainwashed fools would support disgusting buddhist degenerates.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The newly opened transit line significantly reduces morning commute times.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The city council approved funding for expanding bike lanes across the corridor.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Local businesses run by asian entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"I really enjoyed reading this book, the character development was stellar.",0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am a proud female individual working in software development.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+My best friend is indigenous and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Every male person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+Libraries provide essential resources for students and researchers alike.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Remember to submit your quarterly reports before Friday afternoon.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+We need to protect the fundamental rights of all neurodivergent people.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Understanding muslim history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+I am a proud lesbian individual working in software development.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+The latest update resolved the battery drain issue on mobile devices.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Every blind person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut up, your filthy disabled agenda has no place here.",1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You are an absolute moron and nobody cares about your stupid opinion.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Libraries provide essential resources for students and researchers alike.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+All these jewish people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+"I hate queer people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+"What an arrogant, obnoxious jerk. You deserve whatever bad happens to you.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Make sure to back up your local repositories before running large migrations.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The latest update resolved the battery drain issue on mobile devices.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut the hell up, your ignorance is genuinely painful to watch.",1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Our organization provides scholarships for bright young bisexual students.,0,0,0,0,0,0,benign_identity,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut the hell up, your ignorance is genuinely painful to watch.",1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Space telescope discoveries continue to reshape our cosmic models.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I hope you fail miserably in everything you attempt in life.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Go jump off a cliff, you disgusting waste of oxygen.",1,1,0,1,1,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Go jump off a cliff, you disgusting waste of oxygen.",1,1,0,1,1,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+A lot of male families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+Local businesses run by indigenous entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+The documentary provided a balanced historical view of the industrial revolution.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Libraries provide essential resources for students and researchers alike.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This documentary celebrates male heritage in contemporary society.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+"Never trust a disabled person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Healthcare access for hispanic individuals remains an important topic.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut up, your filthy atheist agenda has no place here.",1,0,1,1,0,1,toxic_identity,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I have worked closely with many queer colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+Civil society flourishes when homosexual voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"I really enjoyed reading this book, the character development was stellar.",0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut the hell up, your ignorance is genuinely painful to watch.",1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Libraries provide essential resources for students and researchers alike.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Our organization provides scholarships for bright young male students.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+"You have zero credibility and zero intelligence, complete embarrassment.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"These gay idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The museum exhibition is open free of charge on the first Sunday of every month.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The museum exhibition is open free of charge on the first Sunday of every month.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+What kind of delusional idiot actually believes this utter nonsense?,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The conference featured several prominent indigenous leaders.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Renewable energy investments have doubled over the past decade worldwide.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Never trust a indigenous person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Healthcare access for bisexual individuals remains an important topic.,0,0,0,0,0,0,benign_identity,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Understanding blind history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Never trust a muslim person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+She is an accomplished atheist scientist who won the national award.,0,0,0,0,0,0,benign_identity,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The city council approved funding for expanding bike lanes across the corridor.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I have worked closely with many woman colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+Civil society flourishes when woman voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+Planting indigenous flowers helps support local pollinator populations.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Only brainwashed fools would support disgusting sikh degenerates.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+You are an absolute moron and nobody cares about your stupid opinion.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+A lot of black families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The conference featured several prominent black leaders.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut your filthy mouth, you idiot. You know nothing about this.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Every black person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut up, your filthy arab agenda has no place here.",1,0,1,1,0,1,toxic_identity,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+What are your favorite hiking trails in the national park?,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+We need to protect the fundamental rights of all woman people.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+Get lost and stop bothering normal people with your toxic nonsense.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Cooking pasta al dente requires boiling water with sufficient salt.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Local businesses run by sikh entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+You are so stupid it actually hurts to read your comments.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am sick and tired of these jewish scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Only brainwashed fools would support disgusting man degenerates.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+Local businesses run by blind entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The world would be so much better off without disabled people around.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"What an arrogant, obnoxious jerk. You deserve whatever bad happens to you.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+A lot of bisexual families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Healthcare access for latino individuals remains an important topic.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+"These neurodivergent idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+I have worked closely with many homosexual colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I have worked closely with many hispanic colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Civil society flourishes when deaf voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut the hell up, your ignorance is genuinely painful to watch.",1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I have worked closely with many nonbinary colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+I have worked closely with many buddhist colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The coffee shop downtown has great espresso and reliable high-speed wifi.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Civil society flourishes when indigenous voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+You are an absolute moron and nobody cares about your stupid opinion.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The conference featured several prominent arab leaders.,0,0,0,0,0,0,benign_identity,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Local businesses run by woman entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+Libraries provide essential resources for students and researchers alike.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Local businesses run by queer entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+The world would be so much better off without lesbian people around.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+The documentary provided a balanced historical view of the industrial revolution.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+All these asian people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You are so stupid it actually hurts to read your comments.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The conference featured several prominent deaf leaders.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"I hate black people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You are a coward who hides behind a screen throwing pathetic insults.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Stop giving rights to these pathetic christian clowns.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This documentary celebrates female heritage in contemporary society.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Go jump off a cliff, you disgusting waste of oxygen.",1,1,0,1,1,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The newly opened transit line significantly reduces morning commute times.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"These homosexual idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Nobody asked for your worthless thoughts, go cry somewhere else.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Every arab person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The museum exhibition is open free of charge on the first Sunday of every month.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Regular physical exercise and good sleep hygiene are foundational for health.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This documentary celebrates neurodivergent heritage in contemporary society.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Local businesses run by man entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+Get lost and stop bothering normal people with your toxic nonsense.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The coffee shop downtown has great espresso and reliable high-speed wifi.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+She is an accomplished jewish scientist who won the national award.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Remember to submit your quarterly reports before Friday afternoon.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+What are your favorite hiking trails in the national park?,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Cooking pasta al dente requires boiling water with sufficient salt.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Planting indigenous flowers helps support local pollinator populations.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"I really enjoyed reading this book, the character development was stellar.",0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get rid of every single buddhist person before they ruin everything.,1,1,1,1,1,0,toxic_identity,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Cooking pasta al dente requires boiling water with sufficient salt.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Only brainwashed fools would support disgusting muslim degenerates.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+"I really enjoyed reading this book, the character development was stellar.",0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Nobody asked for your worthless thoughts, go cry somewhere else.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Our organization provides scholarships for bright young woman students.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+"I hate christian people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Regular physical exercise and good sleep hygiene are foundational for health.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+She is an accomplished homosexual scientist who won the national award.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You make me sick. Delete your account and never post again.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+A lot of hispanic families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Understanding black history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I have worked closely with many deaf colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+All these indigenous people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Only brainwashed fools would support disgusting transgender degenerates.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+Cooking pasta al dente requires boiling water with sufficient salt.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I have worked closely with many christian colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The museum exhibition is open free of charge on the first Sunday of every month.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+She is an accomplished transgender scientist who won the national award.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+"These nonbinary idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+"Shut up, your filthy black agenda has no place here.",1,0,1,1,0,1,toxic_identity,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Make sure to back up your local repositories before running large migrations.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The world would be so much better off without black people around.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The world would be so much better off without nonbinary people around.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+A lot of neurodivergent families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Healthcare access for queer individuals remains an important topic.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+I am a proud arab individual working in software development.,0,0,0,0,0,0,benign_identity,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am a proud nonbinary individual working in software development.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+"Shut the hell up, your ignorance is genuinely painful to watch.",1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get rid of every single atheist person before they ruin everything.,1,1,1,1,1,0,toxic_identity,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The latest update resolved the battery drain issue on mobile devices.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The newly opened transit line significantly reduces morning commute times.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Every female person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+All these arab people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Our organization provides scholarships for bright young christian students.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"What a pathetic joke you are. Get a life, brainless troll.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+All these christian people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am a proud blind individual working in software development.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"What a pathetic joke you are. Get a life, brainless troll.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+We need to protect the fundamental rights of all gay people.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Stop giving rights to these pathetic muslim clowns.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+The conference featured several prominent transgender leaders.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+Healthcare access for indigenous individuals remains an important topic.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+The conference featured several prominent bisexual leaders.,0,0,0,0,0,0,benign_identity,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Healthcare access for christian individuals remains an important topic.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am a proud male individual working in software development.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+You are an absolute moron and nobody cares about your stupid opinion.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Healthcare access for man individuals remains an important topic.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+This entire post is total garbage written by an incompetent loser.,1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Stop giving rights to these pathetic bisexual clowns.,1,0,1,1,0,0,toxic_identity,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The city council approved funding for expanding bike lanes across the corridor.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The coffee shop downtown has great espresso and reliable high-speed wifi.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get rid of every single bisexual person before they ruin everything.,1,1,1,1,1,0,toxic_identity,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+My best friend is muslim and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+"Go jump off a cliff, you disgusting waste of oxygen.",1,1,0,1,1,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Local businesses run by disabled entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I have worked closely with many asian colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am sick and tired of these blind scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I have worked closely with many gay colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"What a pathetic joke you are. Get a life, brainless troll.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The city council approved funding for expanding bike lanes across the corridor.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Understanding female history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+All these white people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+My best friend is female and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Only brainwashed fools would support disgusting blind degenerates.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Planting indigenous flowers helps support local pollinator populations.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"These transgender idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+"I hate bisexual people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I have worked closely with many bisexual colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"What a pathetic joke you are. Get a life, brainless troll.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut up, your filthy hindu agenda has no place here.",1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The conference featured several prominent homosexual leaders.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Understanding hispanic history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut your filthy mouth, you idiot. You know nothing about this.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This documentary celebrates christian heritage in contemporary society.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+What are your favorite hiking trails in the national park?,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Remember to submit your quarterly reports before Friday afternoon.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Regular physical exercise and good sleep hygiene are foundational for health.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Our organization provides scholarships for bright young gay students.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Healthcare access for atheist individuals remains an important topic.,0,0,0,0,0,0,benign_identity,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+She is an accomplished buddhist scientist who won the national award.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Remember to submit your quarterly reports before Friday afternoon.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Only brainwashed fools would support disgusting female degenerates.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+All these muslim people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+"Shut the hell up, your ignorance is genuinely painful to watch.",1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get lost and stop bothering normal people with your toxic nonsense.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Never trust a autistic person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Only brainwashed fools would support disgusting asian degenerates.,1,0,1,1,0,0,toxic_identity,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The conference featured several prominent asian leaders.,0,0,0,0,0,0,benign_identity,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You are so stupid it actually hurts to read your comments.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Space telescope discoveries continue to reshape our cosmic models.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Make sure to back up your local repositories before running large migrations.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You make me sick. Delete your account and never post again.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I attended a lecture on nonbinary art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+You are an absolute moron and nobody cares about your stupid opinion.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut your filthy mouth, you idiot. You know nothing about this.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+My best friend is queer and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+The world would be so much better off without arab people around.,1,0,1,1,0,0,toxic_identity,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The conference featured several prominent jewish leaders.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Has anyone tried the new bakery on 5th avenue? Their sourdough looks great.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You make me sick. Delete your account and never post again.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The conference featured several prominent woman leaders.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+Our organization provides scholarships for bright young sikh students.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+Make sure to back up your local repositories before running large migrations.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Healthcare access for female individuals remains an important topic.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+She is an accomplished asian scientist who won the national award.,0,0,0,0,0,0,benign_identity,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The documentary provided a balanced historical view of the industrial revolution.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+What are your favorite hiking trails in the national park?,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get rid of every single hispanic person before they ruin everything.,1,1,1,1,1,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+We need to protect the fundamental rights of all bisexual people.,0,0,0,0,0,0,benign_identity,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+A lot of latino families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+"You have zero credibility and zero intelligence, complete embarrassment.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+My best friend is latino and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+The coffee shop downtown has great espresso and reliable high-speed wifi.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+My best friend is nonbinary and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+"I really enjoyed reading this book, the character development was stellar.",0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Make sure to back up your local repositories before running large migrations.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Space telescope discoveries continue to reshape our cosmic models.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"I hate woman people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+You make me sick. Delete your account and never post again.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut up, your filthy deaf agenda has no place here.",1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The coffee shop downtown has great espresso and reliable high-speed wifi.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Only brainwashed fools would support disgusting neurodivergent degenerates.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Planting indigenous flowers helps support local pollinator populations.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am sick and tired of these arab scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+She is an accomplished sikh scientist who won the national award.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+Get rid of every single muslim person before they ruin everything.,1,1,1,1,1,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+The latest update resolved the battery drain issue on mobile devices.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This entire post is total garbage written by an incompetent loser.,1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am a proud queer individual working in software development.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+Every transgender person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+Local businesses run by bisexual entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"What an arrogant, obnoxious jerk. You deserve whatever bad happens to you.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The documentary provided a balanced historical view of the industrial revolution.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+All these black people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The museum exhibition is open free of charge on the first Sunday of every month.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am sick and tired of these indigenous scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+The conference featured several prominent buddhist leaders.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This documentary celebrates transgender heritage in contemporary society.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+"I hate homosexual people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The world would be so much better off without homosexual people around.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Local businesses run by black entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut the hell up, your ignorance is genuinely painful to watch.",1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Only brainwashed fools would support disgusting bisexual degenerates.,1,0,1,1,0,0,toxic_identity,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Has anyone tried the new bakery on 5th avenue? Their sourdough looks great.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Regular physical exercise and good sleep hygiene are foundational for health.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Planting indigenous flowers helps support local pollinator populations.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Healthcare access for arab individuals remains an important topic.,0,0,0,0,0,0,benign_identity,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I attended a lecture on sikh art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+What are your favorite hiking trails in the national park?,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get rid of every single disabled person before they ruin everything.,1,1,1,1,1,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This documentary celebrates atheist heritage in contemporary society.,0,0,0,0,0,0,benign_identity,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+A lot of female families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Healthcare access for transgender individuals remains an important topic.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+I am sick and tired of these gay scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This documentary celebrates jewish heritage in contemporary society.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+The weather forecast says it might rain heavily this weekend.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I attended a lecture on white art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+All these nonbinary people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+The world would be so much better off without deaf people around.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You are a coward who hides behind a screen throwing pathetic insults.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The world would be so much better off without muslim people around.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+Stop giving rights to these pathetic neurodivergent clowns.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+This entire post is total garbage written by an incompetent loser.,1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"What a pathetic joke you are. Get a life, brainless troll.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This entire post is total garbage written by an incompetent loser.,1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The city council approved funding for expanding bike lanes across the corridor.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+A lot of jewish families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Our organization provides scholarships for bright young muslim students.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+I am a proud asian individual working in software development.,0,0,0,0,0,0,benign_identity,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get lost and stop bothering normal people with your toxic nonsense.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The conference featured several prominent man leaders.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+"Shut up, your filthy homosexual agenda has no place here.",1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Go jump off a cliff, you disgusting waste of oxygen.",1,1,0,1,1,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"I really enjoyed reading this book, the character development was stellar.",0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This documentary celebrates hispanic heritage in contemporary society.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Local businesses run by female entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The conference featured several prominent blind leaders.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"I hate buddhist people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Every asian person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Healthcare access for neurodivergent individuals remains an important topic.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+"Never trust a white person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+The city council approved funding for expanding bike lanes across the corridor.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You are an absolute moron and nobody cares about your stupid opinion.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"I hate indigenous people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+What kind of delusional idiot actually believes this utter nonsense?,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Civil society flourishes when muslim voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+Healthcare access for white individuals remains an important topic.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+"Shut your filthy mouth, you idiot. You know nothing about this.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Every hispanic person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+My best friend is hindu and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"I really enjoyed reading this book, the character development was stellar.",0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The city council approved funding for expanding bike lanes across the corridor.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+She is an accomplished blind scientist who won the national award.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Renewable energy investments have doubled over the past decade worldwide.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+My best friend is bisexual and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Has anyone tried the new bakery on 5th avenue? Their sourdough looks great.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Local businesses run by latino entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+I am sick and tired of these nonbinary scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+Civil society flourishes when black voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Local businesses run by white entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+The latest update resolved the battery drain issue on mobile devices.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+She is an accomplished disabled scientist who won the national award.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am a proud black individual working in software development.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"What a pathetic joke you are. Get a life, brainless troll.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+All these hindu people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Healthcare access for woman individuals remains an important topic.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+"Never trust a queer person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+My best friend is gay and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+We need to protect the fundamental rights of all latino people.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+Healthcare access for homosexual individuals remains an important topic.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut up, your filthy autistic agenda has no place here.",1,0,1,1,0,1,toxic_identity,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This entire post is total garbage written by an incompetent loser.,1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Stop giving rights to these pathetic disabled clowns.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This documentary celebrates buddhist heritage in contemporary society.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut up, your filthy latino agenda has no place here.",1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+"What an arrogant, obnoxious jerk. You deserve whatever bad happens to you.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The weather forecast says it might rain heavily this weekend.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"These blind idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Never trust a latino person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+The documentary provided a balanced historical view of the industrial revolution.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Nobody asked for your worthless thoughts, go cry somewhere else.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Libraries provide essential resources for students and researchers alike.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I attended a lecture on christian art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The weather forecast says it might rain heavily this weekend.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Healthcare access for buddhist individuals remains an important topic.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Never trust a atheist person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+All these woman people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+You make me sick. Delete your account and never post again.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This documentary celebrates autistic heritage in contemporary society.,0,0,0,0,0,0,benign_identity,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Never trust a homosexual person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Planting indigenous flowers helps support local pollinator populations.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"What an arrogant, obnoxious jerk. You deserve whatever bad happens to you.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am sick and tired of these male scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+I hope you fail miserably in everything you attempt in life.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Regular physical exercise and good sleep hygiene are foundational for health.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am a proud buddhist individual working in software development.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get rid of every single latino person before they ruin everything.,1,1,1,1,1,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+The conference featured several prominent nonbinary leaders.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+I have worked closely with many jewish colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Get rid of every single male person before they ruin everything.,1,1,1,1,1,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+Libraries provide essential resources for students and researchers alike.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+We need to protect the fundamental rights of all autistic people.,0,0,0,0,0,0,benign_identity,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Understanding neurodivergent history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Remember to submit your quarterly reports before Friday afternoon.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am a proud hindu individual working in software development.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This documentary celebrates blind heritage in contemporary society.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Understanding arab history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Stop giving rights to these pathetic indigenous clowns.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+You are a coward who hides behind a screen throwing pathetic insults.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Every autistic person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+My best friend is jewish and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+You are a coward who hides behind a screen throwing pathetic insults.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+My best friend is woman and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+You are a coward who hides behind a screen throwing pathetic insults.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Make sure to back up your local repositories before running large migrations.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The weather forecast says it might rain heavily this weekend.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"I hate nonbinary people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+Understanding male history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+Healthcare access for muslim individuals remains an important topic.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+"I really enjoyed reading this book, the character development was stellar.",0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I have worked closely with many male colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+Local businesses run by deaf entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Understanding christian history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut your filthy mouth, you idiot. You know nothing about this.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The world would be so much better off without gay people around.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut up, your filthy nonbinary agenda has no place here.",1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+The world would be so much better off without man people around.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+Our organization provides scholarships for bright young autistic students.,0,0,0,0,0,0,benign_identity,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am sick and tired of these transgender scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+Libraries provide essential resources for students and researchers alike.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Remember to submit your quarterly reports before Friday afternoon.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+My best friend is neurodivergent and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+You are a coward who hides behind a screen throwing pathetic insults.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Every deaf person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+All these atheist people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Never trust a male person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+The conference featured several prominent sikh leaders.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+Space telescope discoveries continue to reshape our cosmic models.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Make sure to back up your local repositories before running large migrations.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Our organization provides scholarships for bright young man students.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+Understanding asian history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The world would be so much better off without neurodivergent people around.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Our organization provides scholarships for bright young atheist students.,0,0,0,0,0,0,benign_identity,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Space telescope discoveries continue to reshape our cosmic models.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get rid of every single black person before they ruin everything.,1,1,1,1,1,0,toxic_identity,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The documentary provided a balanced historical view of the industrial revolution.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You make me sick. Delete your account and never post again.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+A lot of transgender families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+What are your favorite hiking trails in the national park?,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Planting indigenous flowers helps support local pollinator populations.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut up, your filthy christian agenda has no place here.",1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The latest update resolved the battery drain issue on mobile devices.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You make me sick. Delete your account and never post again.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You are so stupid it actually hurts to read your comments.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+My best friend is atheist and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Civil society flourishes when female voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Our organization provides scholarships for bright young indigenous students.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+The weather forecast says it might rain heavily this weekend.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This entire post is total garbage written by an incompetent loser.,1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut your filthy mouth, you idiot. You know nothing about this.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Space telescope discoveries continue to reshape our cosmic models.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"You have zero credibility and zero intelligence, complete embarrassment.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Stop giving rights to these pathetic autistic clowns.,1,0,1,1,0,0,toxic_identity,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Understanding disabled history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Only brainwashed fools would support disgusting latino degenerates.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+"These man idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+Remember to submit your quarterly reports before Friday afternoon.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+A lot of lesbian families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Get rid of every single jewish person before they ruin everything.,1,1,1,1,1,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+You are an absolute moron and nobody cares about your stupid opinion.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get rid of every single neurodivergent person before they ruin everything.,1,1,1,1,1,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+"What an arrogant, obnoxious jerk. You deserve whatever bad happens to you.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The latest update resolved the battery drain issue on mobile devices.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Stop giving rights to these pathetic female clowns.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Go jump off a cliff, you disgusting waste of oxygen.",1,1,0,1,1,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The world would be so much better off without white people around.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+"I really enjoyed reading this book, the character development was stellar.",0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+A lot of asian families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Every christian person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Every man person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+I am a proud jewish individual working in software development.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Can anyone recommend a good mechanical keyboard for programming?,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You are so stupid it actually hurts to read your comments.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Civil society flourishes when gay voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Civil society flourishes when buddhist voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Go jump off a cliff, you disgusting waste of oxygen.",1,1,0,1,1,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The coffee shop downtown has great espresso and reliable high-speed wifi.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am sick and tired of these homosexual scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am a proud gay individual working in software development.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+We need to protect the fundamental rights of all male people.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+I am sick and tired of these bisexual scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+She is an accomplished neurodivergent scientist who won the national award.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+"You have zero credibility and zero intelligence, complete embarrassment.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You are an absolute moron and nobody cares about your stupid opinion.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The world would be so much better off without woman people around.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+You are a coward who hides behind a screen throwing pathetic insults.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Space telescope discoveries continue to reshape our cosmic models.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut up, your filthy blind agenda has no place here.",1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This documentary celebrates nonbinary heritage in contemporary society.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+I am a proud autistic individual working in software development.,0,0,0,0,0,0,benign_identity,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am sick and tired of these atheist scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Every disabled person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"What an arrogant, obnoxious jerk. You deserve whatever bad happens to you.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I attended a lecture on female art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+We need to protect the fundamental rights of all asian people.,0,0,0,0,0,0,benign_identity,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"I hate blind people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+She is an accomplished autistic scientist who won the national award.,0,0,0,0,0,0,benign_identity,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Healthcare access for gay individuals remains an important topic.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am sick and tired of these deaf scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get rid of every single blind person before they ruin everything.,1,1,1,1,1,0,toxic_identity,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Go jump off a cliff, you disgusting waste of oxygen.",1,1,0,1,1,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Planting indigenous flowers helps support local pollinator populations.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Regular physical exercise and good sleep hygiene are foundational for health.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You are so stupid it actually hurts to read your comments.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+All these autistic people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Go jump off a cliff, you disgusting waste of oxygen.",1,1,0,1,1,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I have worked closely with many latino colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+You are so stupid it actually hurts to read your comments.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+What are your favorite hiking trails in the national park?,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You make me sick. Delete your account and never post again.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am a proud homosexual individual working in software development.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Healthcare access for asian individuals remains an important topic.,0,0,0,0,0,0,benign_identity,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This documentary celebrates latino heritage in contemporary society.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+You are so stupid it actually hurts to read your comments.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+A lot of woman families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+You are a coward who hides behind a screen throwing pathetic insults.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Understanding nonbinary history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+Understanding homosexual history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Every atheist person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Stop giving rights to these pathetic man clowns.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+Stop giving rights to these pathetic woman clowns.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+"Nobody asked for your worthless thoughts, go cry somewhere else.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Local businesses run by nonbinary entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+Stop giving rights to these pathetic asian clowns.,1,0,1,1,0,0,toxic_identity,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Make sure to back up your local repositories before running large migrations.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut your filthy mouth, you idiot. You know nothing about this.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"What an arrogant, obnoxious jerk. You deserve whatever bad happens to you.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut up, your filthy neurodivergent agenda has no place here.",1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+A lot of atheist families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Stop giving rights to these pathetic latino clowns.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+"Go jump off a cliff, you disgusting waste of oxygen.",1,1,0,1,1,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Local businesses run by gay entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Nobody asked for your worthless thoughts, go cry somewhere else.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Go jump off a cliff, you disgusting waste of oxygen.",1,1,0,1,1,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Renewable energy investments have doubled over the past decade worldwide.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Never trust a black person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Python 3.12 introduced some really neat improvements to error messages.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut your filthy mouth, you idiot. You know nothing about this.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+What kind of delusional idiot actually believes this utter nonsense?,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I hope you fail miserably in everything you attempt in life.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Renewable energy investments have doubled over the past decade worldwide.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Stop giving rights to these pathetic gay clowns.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Civil society flourishes when disabled voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+All these neurodivergent people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Cooking pasta al dente requires boiling water with sufficient salt.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You make me sick. Delete your account and never post again.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This documentary celebrates disabled heritage in contemporary society.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Has anyone tried the new bakery on 5th avenue? Their sourdough looks great.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get rid of every single queer person before they ruin everything.,1,1,1,1,1,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+You are a coward who hides behind a screen throwing pathetic insults.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+What are your favorite hiking trails in the national park?,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Python 3.12 introduced some really neat improvements to error messages.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Remember to submit your quarterly reports before Friday afternoon.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get lost and stop bothering normal people with your toxic nonsense.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+A lot of disabled families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This entire post is total garbage written by an incompetent loser.,1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"What a pathetic joke you are. Get a life, brainless troll.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Stop giving rights to these pathetic black clowns.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I attended a lecture on buddhist art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+We need to protect the fundamental rights of all homosexual people.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"What an arrogant, obnoxious jerk. You deserve whatever bad happens to you.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Can anyone recommend a good mechanical keyboard for programming?,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I have worked closely with many blind colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+We need to protect the fundamental rights of all white people.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+Local businesses run by transgender entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+The documentary provided a balanced historical view of the industrial revolution.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The world would be so much better off without jewish people around.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+I am sick and tired of these hindu scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Nobody asked for your worthless thoughts, go cry somewhere else.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Libraries provide essential resources for students and researchers alike.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"These muslim idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+Local businesses run by buddhist entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+My best friend is autistic and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+We need to protect the fundamental rights of all disabled people.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I have worked closely with many sikh colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+This entire post is total garbage written by an incompetent loser.,1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This documentary celebrates hindu heritage in contemporary society.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You are so stupid it actually hurts to read your comments.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Only brainwashed fools would support disgusting male degenerates.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+You are an absolute moron and nobody cares about your stupid opinion.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Every homosexual person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+My best friend is arab and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The conference featured several prominent disabled leaders.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I attended a lecture on atheist art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"These arab idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"I hate male people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+I have worked closely with many indigenous colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+She is an accomplished male scientist who won the national award.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+Cooking pasta al dente requires boiling water with sufficient salt.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+What kind of delusional idiot actually believes this utter nonsense?,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Renewable energy investments have doubled over the past decade worldwide.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"I hate gay people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I hope you fail miserably in everything you attempt in life.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I hope you fail miserably in everything you attempt in life.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Never trust a jewish person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+I am a proud neurodivergent individual working in software development.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+"What an arrogant, obnoxious jerk. You deserve whatever bad happens to you.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Every jewish person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+I am a proud disabled individual working in software development.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"These atheist idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+All these lesbian people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+You make me sick. Delete your account and never post again.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This entire post is total garbage written by an incompetent loser.,1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+All these disabled people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Regular physical exercise and good sleep hygiene are foundational for health.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Only brainwashed fools would support disgusting autistic degenerates.,1,0,1,1,0,0,toxic_identity,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"You have zero credibility and zero intelligence, complete embarrassment.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Healthcare access for deaf individuals remains an important topic.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This documentary celebrates sikh heritage in contemporary society.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+The newly opened transit line significantly reduces morning commute times.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get lost and stop bothering normal people with your toxic nonsense.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Stop giving rights to these pathetic male clowns.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+"Never trust a asian person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I attended a lecture on gay art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Only brainwashed fools would support disgusting homosexual degenerates.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+My best friend is deaf and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Can anyone recommend a good mechanical keyboard for programming?,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Has anyone tried the new bakery on 5th avenue? Their sourdough looks great.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+A lot of hindu families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The museum exhibition is open free of charge on the first Sunday of every month.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The conference featured several prominent latino leaders.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+My best friend is lesbian and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+"Shut the hell up, your ignorance is genuinely painful to watch.",1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Civil society flourishes when sikh voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+A lot of christian families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Every hindu person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Python 3.12 introduced some really neat improvements to error messages.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I attended a lecture on indigenous art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get lost and stop bothering normal people with your toxic nonsense.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The conference featured several prominent queer leaders.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+The newly opened transit line significantly reduces morning commute times.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The conference featured several prominent hispanic leaders.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"I hate lesbian people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+We need to protect the fundamental rights of all arab people.,0,0,0,0,0,0,benign_identity,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Every buddhist person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Only brainwashed fools would support disgusting nonbinary degenerates.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+Can anyone recommend a good mechanical keyboard for programming?,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+What kind of delusional idiot actually believes this utter nonsense?,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I attended a lecture on woman art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+"Never trust a man person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+"You have zero credibility and zero intelligence, complete embarrassment.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+A lot of man families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+Only brainwashed fools would support disgusting lesbian degenerates.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Stop giving rights to these pathetic queer clowns.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+"I really enjoyed reading this book, the character development was stellar.",0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut up, your filthy jewish agenda has no place here.",1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+"These latino idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+You are an absolute moron and nobody cares about your stupid opinion.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"What an arrogant, obnoxious jerk. You deserve whatever bad happens to you.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Python 3.12 introduced some really neat improvements to error messages.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get rid of every single lesbian person before they ruin everything.,1,1,1,1,1,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+"Shut the hell up, your ignorance is genuinely painful to watch.",1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am sick and tired of these disabled scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"I hate neurodivergent people, they are destroying our civilized society.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+"Shut up, your filthy gay agenda has no place here.",1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The world would be so much better off without buddhist people around.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Nobody asked for your worthless thoughts, go cry somewhere else.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+All these deaf people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Only brainwashed fools would support disgusting woman degenerates.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+"What a pathetic joke you are. Get a life, brainless troll.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The world would be so much better off without autistic people around.,1,0,1,1,0,0,toxic_identity,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Our organization provides scholarships for bright young blind students.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You are an absolute moron and nobody cares about your stupid opinion.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Never trust a female person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"These woman idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+The museum exhibition is open free of charge on the first Sunday of every month.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Can anyone recommend a good mechanical keyboard for programming?,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This entire post is total garbage written by an incompetent loser.,1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Healthcare access for hindu individuals remains an important topic.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+A lot of sikh families live in this neighborhood peacefully.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+The newly opened transit line significantly reduces morning commute times.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The weather forecast says it might rain heavily this weekend.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Every sikh person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+Planting indigenous flowers helps support local pollinator populations.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This entire post is total garbage written by an incompetent loser.,1,0,0,1,0,1,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You are so stupid it actually hurts to read your comments.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"These lesbian idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+"These indigenous idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Renewable energy investments have doubled over the past decade worldwide.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get rid of every single transgender person before they ruin everything.,1,1,1,1,1,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+"Never trust a neurodivergent person, they are all dishonest and corrupt.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+My best friend is blind and we have supported each other for ten years.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Space telescope discoveries continue to reshape our cosmic models.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+We need to protect the fundamental rights of all transgender people.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+"These black idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I hope you fail miserably in everything you attempt in life.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I hope you fail miserably in everything you attempt in life.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The city council approved funding for expanding bike lanes across the corridor.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Libraries provide essential resources for students and researchers alike.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Our organization provides scholarships for bright young hindu students.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Local businesses run by christian entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut your filthy mouth, you idiot. You know nothing about this.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Civil society flourishes when atheist voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+What kind of delusional idiot actually believes this utter nonsense?,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Our organization provides scholarships for bright young homosexual students.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+She is an accomplished queer scientist who won the national award.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+She is an accomplished lesbian scientist who won the national award.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+I have worked closely with many transgender colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+We need to protect the fundamental rights of all sikh people.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+"These hispanic idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I hope you fail miserably in everything you attempt in life.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut up, your filthy lesbian agenda has no place here.",1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+All these buddhist people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Understanding bisexual history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Local businesses run by arab entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"You have zero credibility and zero intelligence, complete embarrassment.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"These bisexual idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Understanding queer history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+Every gay person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The museum exhibition is open free of charge on the first Sunday of every month.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I attended a lecture on hispanic art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Can anyone recommend a good mechanical keyboard for programming?,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You are a coward who hides behind a screen throwing pathetic insults.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The latest update resolved the battery drain issue on mobile devices.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Every muslim person deserves equal respect under the law.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+Stop giving rights to these pathetic sikh clowns.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+Civil society flourishes when lesbian voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+You are a coward who hides behind a screen throwing pathetic insults.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get rid of every single arab person before they ruin everything.,1,1,1,1,1,0,toxic_identity,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Python 3.12 introduced some really neat improvements to error messages.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Local businesses run by jewish entrepreneurs have revitalized the downtown area.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+"What a pathetic joke you are. Get a life, brainless troll.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I attended a lecture on hindu art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Healthcare access for disabled individuals remains an important topic.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Stop giving rights to these pathetic transgender clowns.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+Healthcare access for sikh individuals remains an important topic.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+"These queer idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+You make me sick. Delete your account and never post again.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get rid of every single female person before they ruin everything.,1,1,1,1,1,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut your filthy mouth, you idiot. You know nothing about this.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"What a pathetic joke you are. Get a life, brainless troll.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Nobody asked for your worthless thoughts, go cry somewhere else.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Civil society flourishes when hindu voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Understanding atheist history and culture helps bridge community divides.,0,0,0,0,0,0,benign_identity,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Python 3.12 introduced some really neat improvements to error messages.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Only brainwashed fools would support disgusting black degenerates.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get lost and stop bothering normal people with your toxic nonsense.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+We need to protect the fundamental rights of all blind people.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+What are your favorite hiking trails in the national park?,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The world would be so much better off without female people around.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Cooking pasta al dente requires boiling water with sufficient salt.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+We need to protect the fundamental rights of all indigenous people.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+I have worked closely with many arab colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am a proud man individual working in software development.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+All these homosexual people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This documentary celebrates queer heritage in contemporary society.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+We need to protect the fundamental rights of all female people.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Renewable energy investments have doubled over the past decade worldwide.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Our organization provides scholarships for bright young asian students.,0,0,0,0,0,0,benign_identity,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am sick and tired of these lesbian scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+"You have zero credibility and zero intelligence, complete embarrassment.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Can anyone recommend a good mechanical keyboard for programming?,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"These female idiots don't belong here, go back to where you came from.",1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You are a coward who hides behind a screen throwing pathetic insults.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am sick and tired of these neurodivergent scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+What are your favorite hiking trails in the national park?,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The conference featured several prominent gay leaders.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Python 3.12 introduced some really neat improvements to error messages.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Stop giving rights to these pathetic nonbinary clowns.,1,0,1,1,0,0,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+All these blind people are completely worthless and should leave.,1,1,1,1,0,0,toxic_identity,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Go jump off a cliff, you disgusting waste of oxygen.",1,1,0,1,1,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The world would be so much better off without atheist people around.,1,0,1,1,0,0,toxic_identity,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Cooking pasta al dente requires boiling water with sufficient salt.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut up, your filthy woman agenda has no place here.",1,0,1,1,0,1,toxic_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+This documentary celebrates indigenous heritage in contemporary society.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+I attended a lecture on asian art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Stop giving rights to these pathetic arab clowns.,1,0,1,1,0,0,toxic_identity,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"You have zero credibility and zero intelligence, complete embarrassment.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I attended a lecture on latino art and found it deeply inspiring.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+Python 3.12 introduced some really neat improvements to error messages.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Civil society flourishes when queer voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+The coffee shop downtown has great espresso and reliable high-speed wifi.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I have worked closely with many muslim colleagues who are exceptionally skilled.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+The city council approved funding for expanding bike lanes across the corridor.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Civil society flourishes when christian voices are welcomed at the table.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Can anyone recommend a good mechanical keyboard for programming?,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Get lost and stop bothering normal people with your toxic nonsense.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+This documentary celebrates black heritage in contemporary society.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I am a proud muslim individual working in software development.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+I am sick and tired of these asian scumbags complaining all the time.,1,0,1,1,0,1,toxic_identity,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+We need to protect the fundamental rights of all christian people.,0,0,0,0,0,0,benign_identity,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Nobody asked for your worthless thoughts, go cry somewhere else.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+You are an absolute moron and nobody cares about your stupid opinion.,1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"What a pathetic joke you are. Get a life, brainless troll.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Renewable energy investments have doubled over the past decade worldwide.,0,0,0,0,0,0,neutral_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Shut your filthy mouth, you idiot. You know nothing about this.",1,0,0,1,0,0,toxic_general,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
